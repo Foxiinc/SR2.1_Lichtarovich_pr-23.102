@@ -8,3 +8,5 @@ main();
 
 // Добавлены комментарии к коду
 // Исправлены мелкие ошибки
+
+function newFeature() { return true; }
